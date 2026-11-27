@@ -22,4 +22,3 @@ export class CreateFuncionDto {
   @IsPositive()
   idPelicula!: number;
 }
-
